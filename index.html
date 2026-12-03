@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="QA Buddy: aprende fundamentos, ISTQB, documentación y IA aplicada al testing de software.">
+  <title>QA Buddy | Asistente de Calidad de Software</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar" id="inicio">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="QA Buddy, inicio">
+        <span class="brand-mark" aria-hidden="true">Q</span>
+        <span>QA<span>Buddy</span></span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Abrir menú</span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#sobre">Sobre el proyecto</a>
+        <a href="#pilares">Pilares</a>
+        <a href="#chat">Chatbot</a>
+        <a class="nav-cta" href="#contacto">Consultar <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Hecho para Medellín · comunidad QA</p>
+        <h1>Convierte la teoría QA en <em>práctica real.</em></h1>
+        <p class="hero-text">Aprende fundamentos ISTQB, documenta mejor y usa IA como aliada sin perder el criterio humano.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#chat">Hablar con QA Buddy <span aria-hidden="true">→</span></a>
+          <a class="button button-secondary" href="#pilares">Explorar temas</a>
+        </div>
+        <div class="hero-proof" aria-label="Características principales">
+          <span><strong>ISTQB</strong> Fundamentos claros</span>
+          <span><strong>Práctica</strong> Artefactos útiles</span>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Vista previa del asistente QA Buddy">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="chat-preview">
+          <div class="preview-header">
+            <div class="buddy-avatar">B</div>
+            <div>
+              <strong>QA Buddy</strong>
+              <span><i></i> Disponible</span>
+            </div>
+            <button type="button" aria-label="Más opciones">•••</button>
+          </div>
+          <div class="preview-body">
+            <div class="message bot">¿Qué concepto QA quieres aclarar hoy?</div>
+            <div class="topic-row">
+              <span>ISTQB</span><span>Defectos</span><span>IA en QA</span>
+            </div>
+            <div class="message user">¿Cuál es la diferencia entre verificación y validación?</div>
+            <div class="message bot answer">
+              <strong>Verificación:</strong> ¿construimos bien el producto?<br>
+              <strong>Validación:</strong> ¿construimos el producto correcto?
+            </div>
+          </div>
+          <div class="preview-input">
+            <span>Escribe tu pregunta...</span>
+            <b>↑</b>
+          </div>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="about section container" id="sobre">
+      <div class="section-heading">
+        <p class="section-label">Sobre el proyecto</p>
+        <h2>QA deja de ser confuso cuando conectas <span>conceptos con contexto.</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="problem-card">
+          <span class="card-index">01</span>
+          <p>Muchos comienzos en QA se atascan por términos parecidos que cambian completamente el enfoque.</p>
+          <div class="concept-pair">
+            <div><strong>Error</strong><span>Acción humana</span></div>
+            <div><strong>Defecto</strong><span>Imperfección</span></div>
+            <div><strong>Falla</strong><span>Ejecución observada</span></div>
+          </div>
+        </div>
+        <div class="solution-copy">
+          <p>QA Buddy resuelve esa falta de claridad explicando conceptos ISTQB con ejemplos cotidianos y mostrando cómo aplicarlos al documentar casos de prueba, criterios de aceptación y reportes de defectos.</p>
+          <ul>
+            <li><span>✓</span> Lenguaje claro, sin jerga innecesaria</li>
+            <li><span>✓</span> Diferencias que puedes recordar y usar</li>
+            <li><span>✓</span> Ejemplos para hablar con equipo y negocio</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="pillars section" id="pilares">
+      <div class="container">
+        <div class="section-heading centered">
+          <p class="section-label">Los tres pilares</p>
+          <h2>Todo lo que necesitas para dar tus <span>primeros pasos QA.</span></h2>
+        </div>
+        <div class="pillar-grid">
+          <article class="pillar-card">
+            <div class="pillar-icon coral" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.4 8.7-8 10-4.6-1.3-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-5"/></svg>
+            </div>
+            <span class="card-index">01</span>
+            <h3>Fundamentos e ISTQB</h3>
+            <p>Domina principios, niveles de prueba, técnicas de diseño y el vocabulario esencial.</p>
+            <a href="#chat" data-topic="ISTQB">Aprender fundamentos <span>→</span></a>
+          </article>
+          <article class="pillar-card featured">
+            <div class="pillar-icon blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6z"/><path d="M15 3v4h4M9 12h6M9 16h6"/></svg>
+            </div>
+            <span class="card-index">02</span>
+            <h3>Documentación y Artefactos QA</h3>
+            <p>Redacta casos, criterios de aceptación y reportes de defectos con claridad y evidencia.</p>
+            <a href="#chat" data-topic="Artefactos">Mejorar documentación <span>→</span></a>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-icon gold" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3l1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5L12 3zM18 14l.8 2.2L21 17l-2.2.8L18 20l-.8-2.2L15 17l2.2-.8L18 14z"/></svg>
+            </div>
+            <span class="card-index">03</span>
+            <h3>Tips, Píldoras e IA</h3>
+            <p>Recibe consejos cortos y usa IA para acelerar ideas sin delegarle el criterio al modelo.</p>
+            <a href="#chat" data-topic="IA en QA">Ver tips e IA <span>→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="chat-section section" id="chat">
+      <div class="container chat-layout">
+        <div class="chat-intro">
+          <p class="section-label">Asistente interactivo</p>
+          <h2>Pregunta lo que quieras. Empieza por lo <span>fundamental.</span></h2>
+          <p>QA Buddy te acompaña con respuestas claras y te propone el siguiente concepto para seguir aprendiendo.</p>
+          <div class="suggestion-list">
+            <button type="button" data-question="¿Cuál es la diferencia entre error, defecto y falla?">Error, defecto y falla</button>
+            <button type="button" data-question="¿Qué son los 7 principios del testing?">Los 7 principios</button>
+            <button type="button" data-question="¿Cómo hago un reporte de bug?">Crear un reporte de bug</button>
+          </div>
+        </div>
+
+        <div class="chatbot" aria-label="Chat con QA Buddy">
+          <div class="chat-header">
+            <div class="buddy-avatar">B</div>
+            <div>
+              <strong>QA Buddy</strong>
+              <span><i></i> Responde al instante</span>
+            </div>
+            <button class="topics-button" id="topics-button" type="button" aria-expanded="false" aria-controls="topics-panel">
+              <span aria-hidden="true">▦</span> Temas
+            </button>
+          </div>
+          <div class="selected-topic" id="selected-topic" aria-live="polite" hidden>
+            <span id="selected-topic-label"></span>
+            <strong id="selected-topic-value"></strong>
+          </div>
+          <div class="topics-panel" id="topics-panel" aria-label="Filtrar temas" hidden>
+            <label for="topic-filter">Filtrar por categoría</label>
+            <select id="topic-filter">
+              <option value="">Elige una categoría</option>
+              <option value="fundamentos">Fundamentos e ISTQB</option>
+              <option value="tecnicas">Técnicas de prueba</option>
+              <option value="documentacion">Documentación QA</option>
+              <option value="ia">IA y tips</option>
+              <option value="cursos">Cursos</option>
+            </select>
+            <div class="topic-results" id="topic-results" aria-live="polite">
+              <p class="topics-empty">Elige una categoría para ver sus temas.</p>
+            </div>
+          </div>
+          <div class="messages" id="messages" aria-live="polite">
+            <div class="message bot">¡Hola! Soy QA Buddy. Pregunta por un concepto, artefacto o consejo y te explico paso a paso.</div>
+          </div>
+          <form class="chat-form" id="chat-form">
+            <label class="sr-only" for="chat-input">Escribe tu pregunta de QA</label>
+            <input id="chat-input" type="text" placeholder="Ej: ¿qué es Gherkin?" autocomplete="off">
+            <button type="submit" aria-label="Enviar pregunta">↑</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contacto">
+      <div class="container contact-card">
+        <div>
+          <p class="section-label">¿Tienes una pregunta concreta?</p>
+          <h2>Hablemos de tu siguiente reto en QA.</h2>
+        </div>
+        <a class="whatsapp-button" id="whatsapp-button" href="#" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.7A8.5 8.5 0 0 1 8 18.9L3.5 20l1.2-4.4A8.5 8.5 0 1 1 20.5 11.7z"/><path d="M8.5 7.8c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.7c.1.3.1.5-.1.7l-.5.6c-.2.2-.1.4 0 .6.5.9 1.2 1.6 2.1 2.1.2.1.4.2.6 0l.7-.8c.2-.2.4-.3.7-.2l1.6.8c.3.1.5.3.5.5 0 .3-.1 1.2-.7 1.7-.5.5-1.2.8-2.1.6-1.1-.2-2.5-.8-3.9-2.1-1.2-1.1-2-2.5-2.2-3.5-.2-.8 0-1.5.2-1.9z"/></svg>
+          Consultar por WhatsApp
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <a class="brand" href="#inicio"><span class="brand-mark">Q</span><span>QA<span>Buddy</span></span></a>
+      <p>Aprender QA, paso a paso · Medellín</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
